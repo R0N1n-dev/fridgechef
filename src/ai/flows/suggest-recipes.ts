@@ -1,4 +1,4 @@
-// use server'
+'use server';
 
 /**
  * @fileOverview Recipe suggestion flow based on available ingredients.
